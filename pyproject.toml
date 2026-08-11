@@ -3,21 +3,19 @@ name = "Quantize"
 version = "0.1.0"
 description = "Model Quantize"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.13"
 dependencies = [
     "numpy",
     "hf",
     "torch",
     "torchvision",
     "torchaudio",
-    "numpy",
-    "llmcompressor",
-    "lm-eval",
-    "transformers==4.57.1",
+    "llmcompressor==0.12.0.1",
+    "transformers>=5.5.0",
     "ninja>=1.13.0",
-    "compressed-tensors",
+    "compressed-tensors==0.17.1",
     "datasets",
-    "psutil"
+    "psutil",
 ]
 
 [[tool.uv.index]]
